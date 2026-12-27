@@ -1,2 +1,2 @@
-# -join.neurokey.fr
+# join.neurokey.fr
 landing aok
