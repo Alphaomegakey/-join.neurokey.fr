@@ -8,8 +8,8 @@
   'use strict';
 
   var CONFIG = {
-    ga4: 'G-XXXXXXXXXX',        /* Google Analytics : ID de mesure, du type G-AB12CD34EF */
-    meta: '0000000000000000'    /* Meta : ID du pixel, 15 ou 16 chiffres (Events Manager) */
+    ga4: 'G-G7DBV0W4FG',        /* Google Analytics : ID de mesure, du type G-AB12CD34EF */
+    meta: '2642210326298080'    /* Meta : ID du pixel, 15 ou 16 chiffres (Events Manager) */
   };
 
   var KEY = 'aok-consent';
