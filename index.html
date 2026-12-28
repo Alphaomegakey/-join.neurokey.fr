@@ -75,6 +75,10 @@ body.light :focus-visible{outline-color:var(--navy)}
 @media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
 
+.legal a{text-underline-offset:3px}
+.cc-open{font:inherit;color:inherit;background:none;border:0;padding:0;margin-left:18px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cc-open:focus-visible{outline:2px solid var(--saffron);outline-offset:3px}
+
 </style>
 </head>
 <body>
@@ -194,7 +198,7 @@ legend{font-size:.86rem;color:rgba(251,248,242,.85);margin-bottom:8px}
 </div>
 
 <div class="hero-inner">
-  <div class="topbar"><div class="brand"><a class="logo" href="#haut" aria-label="Alpha Omega Key, accueil"><span class="logo-a">AOK</span><span class="logo-sep"></span><span class="logo-n">Alpha<br>Omega Key</span></a><p class="tag">Body. Mind. Purpose.</p></div><nav class="sitenav" aria-label="Navigation principale"><a href="a-propos.html">À propos</a><a href="experience.html">L’expérience</a></nav></div>
+  <div class="topbar"><div class="brand"><a class="logo" href="#haut" aria-label="Alpha Omega Key, accueil"><span class="logo-a">AOK</span><span class="logo-sep"></span><span class="logo-n">Alpha<br>Omega Key</span></a><p class="tag">Body. Mind. Purpose.</p></div><nav class="sitenav" aria-label="Navigation principale"><a href="a-propos.html">À propos</a><a href="experience.html">L’expérience</a><a href="faq.html">FAQ</a></nav></div>
   <i class="tick"></i>
 
   <h1>Et si votre prochaine grande découverte était <em>vous-même&nbsp;?</em></h1>
@@ -234,7 +238,7 @@ legend{font-size:.86rem;color:rgba(251,248,242,.85);margin-bottom:8px}
     </div>
 
     <p class="status" id="status" role="status" aria-live="polite"></p>
-    <p class="fine">Vous rejoignez la liste d’attente du produit AOK et nous vous prévenons dès son ouverture. Un email de confirmation vous sera envoyé, puis l’accès à la bibliothèque de guides AOK. Vous pouvez vous désinscrire à tout moment.</p>
+    <p class="fine">Vous rejoignez la liste d’attente du produit AOK et nous vous prévenons dès son ouverture. Un email de confirmation vous sera envoyé, puis l’accès à la bibliothèque de guides AOK. Vous pouvez vous désinscrire à tout moment. Consultez notre <a href="confidentialite.html">politique de confidentialité</a>.</p>
   </form>
   <noscript><style>.more{grid-template-rows:1fr!important;opacity:1!important;visibility:visible!important}#next{display:none!important}</style></noscript>
 
@@ -268,14 +272,14 @@ legend{font-size:.86rem;color:rgba(251,248,242,.85);margin-bottom:8px}
 </div>
 <div class="foot-grid">
   <div class="foot-brand"><a class="logo" href="index.html" aria-label="Alpha Omega Key, accueil"><span class="logo-a">AOK</span><span class="logo-sep"></span><span class="logo-n">Alpha<br>Omega Key</span></a><p class="tag">Body. Mind. Purpose.</p><p class="addr">Alpha Omega Key, Lyon, France</p></div>
-  <nav aria-label="Pages du site"><h2>Pages</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="experience.html">L’expérience</a></li></ul></nav>
+  <nav aria-label="Pages du site"><h2>Pages</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="experience.html">L’expérience</a></li><li><a href="faq.html">FAQ</a></li></ul></nav>
   <div><h2>Nous suivre</h2><ul>
     <li><a class="soc" href="https://www.facebook.com/profile.php?id=61588789721095" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M13.2 19v-6.2h2.1l.35-2.5H13.2V8.8c0-.7.25-1.2 1.25-1.2h1.3V5.4c-.25 0-1-.1-1.9-.1-1.9 0-3.2 1.15-3.2 3.3v1.7H8.6v2.5h2.05V19z" fill="currentColor"/></svg><span>Facebook</span><span class="sr"> (s’ouvre dans un nouvel onglet)</span></a></li>
     <li><a class="soc" href="https://www.instagram.com/alphaomegakey/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span><span class="sr"> (s’ouvre dans un nouvel onglet)</span></a></li>
   </ul></div>
   <div><h2>Écrire</h2><p><a href="mailto:contact@alphaomegakey.fr">contact@alphaomegakey.fr</a></p></div>
 </div>
-<p class="legal">© 2026 Alpha Omega Key</p>
+<p class="legal">© 2026 Alpha Omega Key. <a href="confidentialite.html">Politique de confidentialité</a><button type="button" class="cc-open" data-cc-open hidden>Gérer mes cookies</button></p>
 </footer>
 
 <script>
@@ -330,5 +334,6 @@ legend{font-size:.86rem;color:rgba(251,248,242,.85);margin-bottom:8px}
 })();
 </script>
 
+<script src="consent.js" defer></script>
 </body>
 </html>
